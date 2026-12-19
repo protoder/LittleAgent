@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8.0          # тесты можно запускать и без него: python -m unittest discover -s tests -t .
+pyinstaller>=6.0     # сборка exe (build.py)
+cryptography>=42     # необязательно: тесты сверяют собственный Ed25519 с эталонной реализацией
